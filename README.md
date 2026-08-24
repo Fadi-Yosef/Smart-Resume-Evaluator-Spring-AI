@@ -86,8 +86,4 @@ src/main/java/com/fadi/springai/
 src/main/resources/prompts/
   system-recruiter.txt
   user-evaluation.txt
-```
-
-## Security note
-
-Do not put your OpenAI API key in source files or GitHub. Use `OPENAI_API_KEY` in your local environment or IntelliJ run configuration only.
+```.
