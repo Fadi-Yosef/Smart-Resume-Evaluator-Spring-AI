@@ -1,0 +1,23 @@
+### Text evaluation — click the green arrow in IntelliJ
+POST http://localhost:8080/api/evaluations
+Content-Type: application/json
+
+{
+  "resumeText": "Jane Doe, Java developer. 3 years with Spring Boot, REST APIs and PostgreSQL. Built an internal recruitment portal.",
+  "jobDescriptionText": "Senior Java Engineer. Required: Java, Spring Boot, REST, PostgreSQL, Docker, Kubernetes. Nice to have: AWS."
+}
+
+### PDF evaluation (optional) — update the file paths first
+# POST http://localhost:8080/api/evaluations
+# Content-Type: multipart/form-data; boundary=boundary
+#
+# --boundary
+# Content-Disposition: form-data; name="resumeFile"; filename="resume.pdf"
+# Content-Type: application/pdf
+#
+# < C:/Users/deltagare/Documents/resume.pdf
+# --boundary
+# Content-Disposition: form-data; name="jobDescriptionText"
+#
+# Senior Java Engineer. Required: Java, Spring Boot, REST, PostgreSQL.
+# --boundary--

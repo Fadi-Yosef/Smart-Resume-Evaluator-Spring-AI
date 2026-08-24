@@ -1,0 +1,9 @@
+Evaluate how well the resume matches the job description.
+
+RESUME:
+{resumeText}
+
+JOB DESCRIPTION:
+{jobDescriptionText}
+
+Score the overall fit, list matching strengths, list missing skills, and give actionable feedback the candidate can use to improve this application.

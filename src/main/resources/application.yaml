@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: workshop-1-smart-resume-evaluator
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 12MB
+  ai:
+    openai:
+      # Set this when you run the app. Do not commit a real key.
+      # PowerShell: $env:OPENAI_API_KEY="sk-..."
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.2
